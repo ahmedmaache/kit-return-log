@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Kit Return Log handles your equipment records, exports, and support requests.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy | Kit Return Log</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f4f7f5;
+      --surface: #ffffff;
+      --text: #192923;
+      --muted: #475e54;
+      --accent: #145b43;
+      --border: #ccded4;
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--background); color: var(--text); }
+    main {
+      max-width: 48rem;
+      margin: clamp(1rem, 6vw, 4rem) auto;
+      padding: clamp(1.25rem, 6vw, 3.5rem);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 1.25rem;
+    }
+    h1, h2 { line-height: 1.2; letter-spacing: -0.025em; }
+    h1 { margin: 0.35rem 0 0.75rem; font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin: 0 0 0.65rem; font-size: 1.3rem; }
+    p { margin: 0.5rem 0; }
+    section { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+    .app-name { font-weight: 700; color: var(--accent); }
+    .publisher { color: var(--muted); }
+    a { color: var(--accent); text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (max-width: 50rem) { main { margin-inline: 1rem; } }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0c1a15;
+        --surface: #152820;
+        --text: #ecf5f0;
+        --muted: #bad0c6;
+        --accent: #a6e7c9;
+        --border: #345747;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="app-name">Kit Return Log</p>
+      <h1>Privacy Policy</h1>
+      <p class="publisher">Published by {{PUBLISHER_NAME}}</p>
+      <p>This policy explains how the Kit Return Log Android app handles your equipment handover records.</p>
+    </header>
+    <section aria-labelledby="storage">
+      <h2 id="storage">Records on your device</h2>
+      <p>Kit Return Log saves dated handover records with the titles, optional notes, equipment names, and return statuses you enter. It uses this information to display, update, and export your equipment records. You decide what to include in a record.</p>
+      <p>The app stores records in app-private Android storage and excludes them from Android's standard app backup and device transfer mechanisms. The app has no accounts, ads, analytics, or cloud sync. It does not automatically send your records to the publisher or a third party.</p>
+    </section>
+    <section aria-labelledby="exports">
+      <h2 id="exports">CSV exports</h2>
+      <p>When you choose to export a record, Kit Return Log writes a CSV file to the destination you select using the Android file picker. If you select a cloud or third-party provider, that provider can receive the file and handle it under its own terms. The CSV may contain anything you entered in the exported record.</p>
+    </section>
+    <section aria-labelledby="deletion">
+      <h2 id="deletion">Retention and deletion</h2>
+      <p>Records stay in app storage until you delete them. You can delete an individual record in Kit Return Log. Clearing the app's storage in Android settings or uninstalling the app removes its on-device records. To remove exported copies, delete them where you saved or shared them.</p>
+    </section>
+    <section aria-labelledby="contact">
+      <h2 id="contact">Privacy and support contact</h2>
+      <p>Contact {{PUBLISHER_NAME}} at <a href="mailto:{{SUPPORT_EMAIL}}">{{SUPPORT_EMAIL}}</a> for app support or a privacy question. If you email us, we use your address and message to respond. Please send only information needed to describe the issue.</p>
+      <p>You can ask us to delete your support message. Support messages are kept while needed to respond or resolve the issue, or as required by law. Email providers may process messages in transit and storage.</p>
+    </section>
+  </main>
+</body>
+</html>
